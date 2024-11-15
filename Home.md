@@ -4,6 +4,10 @@
 
 **Welcome to my learning-technical-writing wiki!**
 
+Syntax for emailing: [link text](mailto:email address)
+
+[rbaca4721@gmail.com](mailto:rbaca4721@gmail.com)
+
 Testing creating a table in Markdown language...
 
 | Information type | Description |
